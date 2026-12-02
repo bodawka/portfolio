@@ -53,10 +53,10 @@ export default function Home() {
           <p className="label"><b>02</b>About</p>
           <div className={s.about}>
             <p className="t-heading-m reveal">
-              Before design, I worked as a <span className="serif accent">recruiter</span> and used an ATS every day. The workarounds around it became my first design brief. Now I design web and mobile products end to end.
+              I&apos;ve been designing web and mobile products end to end for 2 years. For one of those years I also worked as a <span className="serif accent">recruiter</span> and used an ATS every day. The workarounds around it became one of my cases.
             </p>
             <dl className={s.facts}>
-              {[["Before", "Recruiting, HR Unit"], ["Studied", "Architecture, KNUCA"], ["Also", "Branding & print"], ["Languages", "EN · UA · RU · CZ (learning)"]].map(([k, v]) => (
+              {[["Recruiting", "HR Unit, 2025–2026"], ["Studied", "Architecture, KNUCA"], ["Also", "Branding & print"], ["Languages", "EN · UA · RU · CZ (learning)"]].map(([k, v]) => (
                 <div key={k}><dt className="t-small muted">{k}</dt><dd className="t-caption">{v}</dd></div>
               ))}
             </dl>

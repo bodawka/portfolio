@@ -47,7 +47,7 @@ export default function SocialApp() {
       />
       <Overview meta={[
         ["Role", "Product designer (solo)"],
-        ["Timeline", "5–6 days"],
+        ["Timeline", "5–6 days · Oct 2025"],
         ["Platform", "iOS · Mobile"],
         ["Scope", "Feature concept"],
       ]} />

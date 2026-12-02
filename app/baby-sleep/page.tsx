@@ -36,7 +36,7 @@ export default function BabySleep() {
       <Overview
         meta={[
           ["Role", "Product designer (solo)"],
-          ["Timeline", "~2 days"],
+          ["Timeline", "~2 days · Oct 2025"],
           ["Platform", "iOS"],
           ["Tools", "Figma, Figma AI, Claude, Gemini"],
         ]}
